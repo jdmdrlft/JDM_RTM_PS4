@@ -6,7 +6,7 @@ Made by **jdm_drlft**. Version **1.8.42**.
 
 Based on **[Arise - RTM](https://github.com/Amethxst/Arise-RTM-GTAV-PS4)** by **yAmethxst** (v2.0.0, [release](https://github.com/Amethxst/Arise-RTM-GTAV-PS4/releases/tag/v2.0.0)), used under its MIT license: see `LICENSE` and `CREDITS.txt`. Full thanks to him for the tool this one grows from: [GitHub](https://github.com/Amethxst/Arise-RTM-GTAV-PS4) · [X](https://x.com/yAmethxst) · [Discord](https://amethxst.dev/discord) · [amethxst.dev](https://amethxst.dev).
 
-It includes the **Names** tab, the **Vehicle** tab, the **Garage Editor** tab and ps4debug-NG v1.3.4 (it adds firmware 14.02). What is different from Arise - RTM is listed in [CHANGELOG.md](CHANGELOG.md), and there is a step by step guide in [HOW_TO_USE.md](HOW_TO_USE.md).
+It includes the **Names** tab, the **Vehicle** tab, the **Garage Editor** tab and ps4debug-NG v1.3.5 (it supports firmware 14.00, 14.02, 14.04 and 14.05). What is different from Arise - RTM is listed in [CHANGELOG.md](CHANGELOG.md), and there is a step by step guide in [HOW_TO_USE.md](HOW_TO_USE.md).
 
 
 ## Features
@@ -24,17 +24,17 @@ It includes the **Names** tab, the **Vehicle** tab, the **Garage Editor** tab an
 
 ## Requirements
 
-- PS4 on **firmware 14.00/14.02**, jailbroken with GoldHEN.
+- PS4 on **firmware 14.00, 14.02, 14.04 or 14.05**, jailbroken with GoldHEN. The tool does not jailbreak the console: your firmware needs its own jailbreak.
 - GTA V **1.57**, EU (`CUSA00411`) or US (`CUSA00419`).
 - A Windows PC on the same network as the console, with .NET Framework 4.8.1.
 
-Tested on firmware 14.02 with GTA V 1.57 (EU).
+Tested on firmware 14.02 with GTA V 1.57 (EU). **Not tried on a console yet on 14.04 and 14.05.**
 
-Firmware **14.02**: `ps4debug.bin` v1.3.4 adds support for it. A ps4debug that is already running is not replaced, so restart the console and jailbreak it again after updating `ps4debug.bin`.
+Firmware **14.04 and 14.05**: `ps4debug.bin` v1.3.5 adds support for them (v1.3.4, in the older downloads, stops at 14.02). As of 24 December 2026 there is **no public jailbreak for 14.05**, so do not update a jailbroken console to it. A ps4debug that is already running is not replaced, so restart the console and jailbreak it again after updating `ps4debug.bin`.
 
 ## How to use
 
-1. Make sure the PS4 is on firmware **14.02**.
+1. Make sure the PS4 is on firmware **14.00, 14.02, 14.04 or 14.05** and that there is a jailbreak with GoldHEN for it.
 2. On the console, open https://webkitty.arabpixel.net/ and jailbreak it.
 3. In GoldHEN, open **Server Settings** and enable **FTP** and **Payload Loader**.
 4. Start GTA V.
@@ -108,7 +108,7 @@ The program is made in `bin\Debug\net481\`, with `ps4debug.bin` and the other fi
 
 - **jdm_drlft**: this tool, including the **Names** tab (`Names/NamesRtm.cs`, MIT, see `LICENSE-NamesRTM`) and the **Vehicle** tab (`Ui/VehiclePanel.cs` and the `Vehicle` folder).
 - **yAmethxst**: the original **Arise - RTM** this tool is based on (v2.0.0, MIT, copyright notice in `LICENSE`): https://github.com/Amethxst/Arise-RTM-GTAV-PS4 · [X](https://x.com/yAmethxst) · [Discord](https://amethxst.dev/discord)
-- **ps4debug-NG** by OpenSourcerer (OSR), maintained by Pharaoh2k: https://github.com/Pharaoh2k/ps4debug-NG. `ps4debug.bin` is v1.3.4 of this payload (see `ps4debug-NG-SOURCE.txt`), licensed GPL-3.0. Its own thanks go to golden, Ctn, SiSTRo, DeathRGH and Pharaoh2k.
+- **ps4debug-NG** by OpenSourcerer (OSR), maintained by Pharaoh2k: https://github.com/Pharaoh2k/ps4debug-NG. `ps4debug.bin` is v1.3.5 of this payload (see `ps4debug-NG-SOURCE.txt`), licensed GPL-3.0. Its own thanks go to golden, Ctn, SiSTRo, DeathRGH and Pharaoh2k.
 - **GoldHEN** by SiSTRo: https://ko-fi.com/sistro/shop
 - **afterglow** by well0nez/m0zz: https://well0nez.github.io/afterglow-web/
 - `libdebug`: the C# client library used to talk to ps4debug, by golden (jogolden): https://github.com/jogolden/ps4debug

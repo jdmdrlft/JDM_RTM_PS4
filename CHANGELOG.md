@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.8.42 (new package, 2026-12-24) - JDM - RTM
+
+### Changed
+- **Firmware 14.04 and 14.05**: `ps4debug.bin` is now ps4debug-NG **v1.3.5**, the official release file (SHA-256 `e86090e5457e469b665b6e699a5938f5f304f81552b2551ebc64322139355b53`). It replaces v1.3.4, which stops at 14.02. 14.00 and 14.02 are still supported.
+- `JDM - RTM.exe` is the same file as before (1.8.42): the support for each firmware is in `ps4debug.bin`, and the commands the tool uses did not change in v1.3.5.
+
+### Things to know
+- **Not tried on a console yet on 14.04 or 14.05.**
+- As of 24 December 2026 there is no public jailbreak for 14.05. The tool needs GoldHEN running, so do not update a jailbroken console to 14.05.
+- A ps4debug that is already running is not replaced: restart the console and jailbreak it again after updating `ps4debug.bin`.
+- To update an older copy, replacing its `ps4debug.bin` with the new one is enough.
+
 ## 1.8.42 - JDM - RTM
 
 ### Fixed
