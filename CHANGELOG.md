@@ -1,5 +1,35 @@
 # Changelog
 
+## 1.9.1 - JDM - RTM
+
+### Added
+- **Kortz Center**: Complete preps + all loot scoped, points of interest, secondary targets, the 27 primary targets with what each one pays, remove cooldown and reset. Save and Restore progress keep a fourth value (`K26_POI_BS`).
+- **Loot bag** (x2, x3, x5, x10) for Cayo Perico and Kortz Center. It lasts until you change session.
+
+### Changed
+- **Money** and the 64-bit statistics are written with the 64-bit function of the game, as the Seren plugin does, instead of `STAT_SET_INT`. The old way is only used if that function cannot be called.
+- Cayo Perico, Diamond Casino and Doomsday write the same values as Seren (uniform, grapple, loot masks and stack values, casino cooldown, Doomsday preps and reset).
+
+### Things to know
+- Not tried on a console yet.
+- In the Kortz Center, the primary target and the progress of the preps are the same stat: choosing a target clears the preps.
+
+## 1.9.0 - JDM - RTM
+
+### Added
+- **Heist Editor** tab. Cayo Perico: preps, target (Panther statue by default), approach, weapons, supply truck, difficulty, secondary loot (gold everywhere, or cocaine for one player), cooldown and reset. Diamond Casino: approach, vault content, difficulty, crew, weapons, vehicle, masks, preps, cooldown and reset. Original heists: setups of the apartment heists and Acts I, II and III of Doomsday. Kortz Center: read and write its three progress stats, save the progress to a file and restore it.
+- **Stats Editor** tab: 408 statistics in the 8 categories of the game, with search, new values typed in the table, **Random (this category)**, **Random (everything)** and a `stats_backup_*.txt` file with the old values before every write. Random keeps the numbers consistent with each other and never changes the RP.
+- **Money** tab: bank, cash, total and pending adjustment of the character; **Add this amount**, **Leave me with this total** (adds or takes away the difference) and **Cancel the pending money**.
+- Statistics bigger than 32 bits are read and written whole.
+
+### Fixed
+- The Names tab said that ps4debug-NG v1.3.5 did not support 14.02 when the connection failed.
+
+### Things to know
+- **The three new tabs have not been tried on a console yet.** They were tested against a simulated console, which checks what is written, not what the game does with it.
+- The Money tab uses the cash gift adjustment of the game (`CASH_GIFT_NEW`). The game or Rockstar may ignore it, and Rockstar can take the money back or ban the account.
+- The Kortz Center page has no Complete preps button: what each value of its stats means is not confirmed.
+
 ## 1.8.42 (new package, 2026-12-24) - JDM - RTM
 
 ### Changed

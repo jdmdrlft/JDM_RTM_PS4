@@ -1,12 +1,12 @@
 # JDM - RTM
 
-Outfit, tattoo, name and vehicle editor, fast run unlock, custom K/D and LS Car Meet / Arena War level 1000 for **GTA V Online 1.57 on PS4**, run from your PC.
+Outfit, tattoo, name, vehicle, heist, stats and money editor, fast run unlock, custom K/D and LS Car Meet / Arena War level 1000 for **GTA V Online 1.57 on PS4**, run from your PC.
 
-Made by **jdm_drlft**. Version **1.8.42**.
+Made by **jdm_drlft**. Version **1.9.1**.
 
 Based on **[Arise - RTM](https://github.com/Amethxst/Arise-RTM-GTAV-PS4)** by **yAmethxst** (v2.0.0, [release](https://github.com/Amethxst/Arise-RTM-GTAV-PS4/releases/tag/v2.0.0)), used under its MIT license: see `LICENSE` and `CREDITS.txt`. Full thanks to him for the tool this one grows from: [GitHub](https://github.com/Amethxst/Arise-RTM-GTAV-PS4) · [X](https://x.com/yAmethxst) · [Discord](https://amethxst.dev/discord) · [amethxst.dev](https://amethxst.dev).
 
-It includes the **Names** tab, the **Vehicle** tab, the **Garage Editor** tab and ps4debug-NG v1.3.5 (it supports firmware 14.00, 14.02, 14.04 and 14.05). What is different from Arise - RTM is listed in [CHANGELOG.md](CHANGELOG.md), and there is a step by step guide in [HOW_TO_USE.md](HOW_TO_USE.md).
+It includes the **Names** tab, the **Vehicle** tab, the **Garage Editor** tab, the **Heist Editor**, **Stats Editor** and **Money** tabs and ps4debug-NG v1.3.5 (it supports firmware 14.00, 14.02, 14.04 and 14.05). What is different from Arise - RTM is listed in [CHANGELOG.md](CHANGELOG.md), and there is a step by step guide in [HOW_TO_USE.md](HOW_TO_USE.md).
 
 
 ## Features
@@ -20,6 +20,9 @@ It includes the **Names** tab, the **Vehicle** tab, the **Garage Editor** tab an
 - **Names tab**: reads and writes the names of your organization, office, MC club, clubhouse, yacht, nightclub, acid lab, acid lab product and mansion pets. It has colour, bold, italic, size and symbol buttons with a live preview that follows the game's rules, and shows how many bytes the name uses (up to 41). The new name is saved in your game; **only you see it**: other players keep seeing the name approved by Rockstar. It connects by itself when you press **2. CONNECT GTAV**, always uses the **Stats character** (Character 1 or 2) chosen in the toolbar at the top (it has no character buttons of its own: until you choose one it asks you to), and writes its messages in this window's log (lines starting with `Names:`).
 - **Vehicle tab**: edits the look of the car you drive (or the last car you drove) with galleries and one **Apply changes** button. Paint (161 colours grouped like the GTA V Save Editor, 62 chameleon paints, custom RGB), neon, xenon, tire smoke (with Patriotic), window tint, wheels of 10 types with pictures, 13 plate styles with pictures, plate text of any character (with a **GHOST PLATE** button), horns and the other mods. **Save to garage** makes the game keep the look and writes the plate, colours and wheels straight into the slot of the car in your garage. It can also **add any game vehicle to a garage** of your character (category Vehicle, with an undo). See [HOW_TO_USE.md](HOW_TO_USE.md) and the section below.
 - **Garage Editor tab** (new in 1.5, by jdm_drlft): it reads your garages by itself when you open it and lists them (apartments, offices, clubhouse, hangar...) with the cars in each one. Choose a garage, then a car, and edit it with the same kind of menu as Vehicle **without taking it out**. Only the options whose place in the saved car is known are there (plate, colours, interior, dashboard, rims, tint, neon colour, headlights, turbo, tyre smoke with its colour, engine, brakes, transmission, suspension, armor, horn, livery and the other mods of each model); a copy of the slot is kept and **Undo garage** puts it back.
+- **Heist Editor tab** (new in 1.9.0): **Cayo Perico** (complete the preps, primary target with the Panther statue, approach vehicle, weapons, supply truck, difficulty, secondary loot with gold everywhere, remove the cooldown, reset), **Diamond Casino** (approach, vault content, difficulty, crew, masks, preps, cooldown, reset), **Original heists** (setups of the apartment heists and the three acts of Doomsday) and **Kortz Center** (complete the preps with every point of interest and secondary target scoped, primary target, cooldown, reset, and save / restore your progress). Cayo Perico and Kortz Center also have a bigger loot bag.
+- **Stats Editor tab** (new in 1.9.0): 408 statistics of the game in the 8 categories of its statistics screen (money earned and spent, time played, time in first person, kills, vehicles, weapons...), with a search box, **Random** for one category or for everything, and a backup file of the old values before every write.
+- **Money tab** (new in 1.9.0): shows the bank, the cash and the total of the character, adds the amount you want (4 B, 4 T, 4 QT, 4 QN or any other) or leaves you with an exact total, taking money away if you have more. It is written as a pending adjustment that the game should apply when you **change session**. **Not confirmed on a console yet.**
 - **Debug tab** (advanced): write or read any stat by name, set a packed value by index, or run a list of writes from a `.txt` file on your PC. Nothing is bundled: the tool writes only what you type or load. See below.
 
 ## Requirements
@@ -28,7 +31,7 @@ It includes the **Names** tab, the **Vehicle** tab, the **Garage Editor** tab an
 - GTA V **1.57**, EU (`CUSA00411`) or US (`CUSA00419`).
 - A Windows PC on the same network as the console, with .NET Framework 4.8.1.
 
-Tested on firmware 14.02 with GTA V 1.57 (EU). **Not tried on a console yet on 14.04 and 14.05.**
+Tested on firmware 14.02 with GTA V 1.57 (EU). **Not tried on a console yet on 14.04 and 14.05.** The **Heist Editor, Stats Editor and Money tabs have not been tried on a console yet**: use a character you can lose, and start with a small change.
 
 Firmware **14.04 and 14.05**: `ps4debug.bin` v1.3.5 adds support for them (v1.3.4, in the older downloads, stops at 14.02). As of 24 December 2026 there is **no public jailbreak for 14.05**, so do not update a jailbroken console to it. A ps4debug that is already running is not replaced, so restart the console and jailbreak it again after updating `ps4debug.bin`.
 
