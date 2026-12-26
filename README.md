@@ -1,50 +1,73 @@
 # JDM - RTM 2.0.0
 
-Editor de **GTA V 1.57 para PS4** que se ejecuta en Windows. Permite consultar garajes, personalizar vehículos, editar nombres y comparar estadísticas de un personaje.
+JDM - RTM is a desktop editor for **GTA V 1.57 on PS4**. Browse garages, customize vehicles, edit names, and compare character stats from Windows or macOS.
 
-Desarrollado por **jdm_drlft** a partir de [Arise - RTM](https://github.com/Amethxst/Arise-RTM-GTAV-PS4) de **yAmethxst**. Consulta los [cambios de la versión 2.0.0](CHANGELOG.md).
+Developed by **jdm_drlft**, based on [Arise - RTM](https://github.com/Amethxst/Arise-RTM-GTAV-PS4) by **yAmethxst**. See the [2.0.0 changelog](CHANGELOG.md).
 
-## Instalación
+## Installation
 
-1. Prepara un PC con Windows y .NET Framework 4.8.1. La PS4 debe tener GoldHEN y ps4debug disponibles en la misma red.
-2. Descarga el paquete completo desde **Releases**. Extrae toda la carpeta en una ubicación con permisos de escritura.
-3. Ejecuta `JDM - RTM.exe` junto a `jdm_backend.dll`. Conserva `profile.ini`, `offsets.ini` y las carpetas de recursos.
-4. Introduce la IP de tu consola, conecta y selecciona el personaje activo. **MP0** corresponde al primero y **MP1** al segundo.
-5. Abre **Garage Editor → Refresh garages**. Comprueba el modelo, la matrícula y la plaza antes de aplicar cambios.
+Download the package for your operating system from **Releases**. Your computer and PS4 must be on the same network. The console needs GoldHEN and ps4debug.
 
-Para actualizar una instalación existente, cierra la aplicación, guarda una copia de tu carpeta y extrae el ZIP de actualización sobre ella. Sustituye el ejecutable y la DLL juntos.
+### Windows
 
-## Matrícula del Centro de Operaciones Móvil
+1. Make sure .NET Framework 4.8.1 is installed.
+2. Extract the entire ZIP to a folder you can write to.
+3. Run `JDM - RTM.exe`. Keep `jdm_backend.dll`, `profile.ini`, `offsets.ini`, and the resource folders alongside the executable.
 
-En **Garage Editor → Bunker** encontrarás cuatro plazas.
+To update an existing installation, close the app and back up its folder. If you have an update ZIP, extract it into that folder. Replace the executable and DLL together.
 
-| Plaza | Contenido |
+### macOS
+
+1. Set up Wine with a compatible .NET Framework 4.8.1 environment. The DMG does not include Wine.
+2. Open the DMG and copy `JDM RTM.app` to **Applications**.
+3. Launch the app from **Applications**. It stores working files in `~/Library/Application Support/JDM-RTM/Neon`.
+
+The macOS package uses a compatibility launcher. If Wine is unavailable, the launcher can also try Mono with WinForms and XQuartz. This fallback is experimental, and some image features may be unavailable. The app is unsigned and has not been notarized, so macOS may block it.
+
+## Connect and check your garage
+
+1. Enter your console’s IP address. Select **Connect PS4**, then **Connect GTAV**.
+2. Select your active character. **MP0** is the first character and **MP1** is the second.
+3. Open **Garage Editor → Refresh garages**. Check the vehicle model, plate, and slot before applying changes.
+
+The five **Wanted Stars** in the header light up as you click, type, or scroll. They fade one at a time after a pause. They do not affect your wanted level in the game.
+
+## Mobile Operations Center license plate
+
+**Garage Editor → Bunker** lists four bays.
+
+| Bay | Contents |
 | --- | --- |
-| 01 · MOC Garage | Vehículo personal guardado dentro del MOC |
-| 02 · Anti-Aircraft Trailer | Remolque antiaéreo |
-| 03 · MOC Cab | Cabina Hauler Custom o Phantom Custom |
-| 04 · MOC Trailer | Remolque del centro de operaciones |
+| 01 · MOC Garage | Personal vehicle stored inside the MOC |
+| 02 · Anti-Aircraft Trailer | Anti-aircraft trailer |
+| 03 · MOC Cab | Hauler Custom or Phantom Custom |
+| 04 · MOC Trailer | Mobile Operations Center trailer |
 
-Selecciona **04 · MOC Trailer → Edit trailer**. Para cambiar el diseño de la placa, elige **Plate style**. Si solo quieres cambiar el diseño, deja la casilla de texto desmarcada.
+The trailer has its own **plate style**. The game automatically copies the cab’s plate text to the trailer when it attaches them. The trailer editor has no separate text field.
 
-El juego copia el texto de la cabina al remolque al engancharlos. Para cambiarlo en ambos, marca **Change plate text on cab AND trailer** y escribe de 1 a 8 caracteres. Se admiten letras A–Z, números y espacios. Por ejemplo, `JDM 2026`.
+1. Select **04 · MOC Trailer → Edit trailer** and choose a **Plate style**.
+2. If you want the editor to request a save, enable **Save after write** before applying the change.
+3. Select **Apply trailer**, review the summary, and confirm.
+4. Return the MOC to storage, request it again, and check the plate.
 
-Pulsa **Apply trailer**, revisa el resumen y confirma. Si quieres solicitar el guardado, activa **Save after write** antes de aplicar. Devuelve el MOC al almacenamiento, vuelve a solicitarlo y comprueba la matrícula. Si la casilla está deshabilitada, verifica que la cabina figure en la plaza 03 y vuelve a cargar los garajes.
+## Other features
 
-## Otras funciones
+- **Garage Editor** exports vehicles and imports JSON into the selected slot. Importing replaces the existing vehicle. If the file contains multiple vehicles, you can choose one.
+- **Vehicle** lets you change paint, wheels, horns, plates, and other options supported by the model.
+- **Names** supports Arena War vehicles and fields of up to 62 bytes. Some characters take more than one byte.
+- **Debug** lets you save two snapshots of the same character’s stats and compare them.
+- The app also includes outfit, tattoo, heist, and stats editors.
 
-- **Garage Editor** permite exportar vehículos e importar un JSON en la plaza seleccionada. La importación sustituye el vehículo existente. Si el archivo contiene varios, puedes elegir uno.
-- **Vehicle** permite modificar pinturas, ruedas, claxon, matrícula y otras opciones compatibles con el modelo.
-- **Names** incluye vehículos de Arena War y campos de hasta 62 bytes. Algunos caracteres ocupan varios bytes.
-- **Debug** permite guardar dos capturas de estadísticas del mismo personaje y comparar sus diferencias.
-- También incluye editores de atuendos, tatuajes, golpes y estadísticas.
+## Compatibility and backups
 
-## Compatibilidad y copias
+A vehicle may appear in the catalog even if your game version does not support it. If a slot is unverified, check the active character and refresh the garage list before continuing.
 
-La presencia de un vehículo en el catálogo no garantiza que la versión instalada del juego lo admita. Si una plaza aparece sin verificar, comprueba los datos del personaje antes de continuar. Conserva las copias de `garage_backups` y verifica los cambios después de reiniciar la sesión. La lectura inmediata no garantiza que el juego conserve los datos.
+Keep the backups in `garage_backups`. Check your changes again after restarting the session. An immediate read-back cannot confirm that the game will retain them.
 
-Esta compilación se ha comprobado con pruebas simuladas. Queda pendiente la validación en consola. Al comunicar un fallo, incluye la versión, la pestaña y los pasos para reproducirlo. Oculta la IP y cualquier dato personal de las capturas.
+This build has passed simulated tests. Testing on PS4 and visual checks on Windows and macOS are still pending. When reporting an issue, include the app version, operating system, tab, and steps to reproduce it. Remove IP addresses and personal details from screenshots.
 
-## Créditos y licencias
+## Credits and licenses
 
-El paquete completo incluye `CREDITS.txt`, `LICENSE`, `LICENSE-NamesRTM` y los avisos de licencia y código fuente de ps4debug-NG. Conserva estos archivos al redistribuirlo. Proyecto independiente, sin afiliación con Rockstar Games.
+The full package includes `CREDITS.txt`, `LICENSE`, `LICENSE-NamesRTM`, and the ps4debug-NG license and source code notices. Keep these files when redistributing the package.
+
+JDM - RTM is an independent project with no affiliation with Rockstar Games.

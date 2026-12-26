@@ -1,29 +1,37 @@
-# Historial de cambios
+# Changelog
 
-## 2.0.0 — 26 de diciembre de 2026
+## 2.0.0 — December 26, 2026
 
-### Centro de Operaciones Móvil
+### Desktop interface
 
-- El búnker muestra por separado el garaje personal, el remolque antiaéreo, la cabina y el remolque del MOC.
-- **Edit trailer** permite elegir el estilo de la matrícula del remolque, incluidas las opciones predeterminadas. El texto se comparte con la cabina y requiere marcar una casilla específica para modificarlo.
-- El editor valida la matrícula antes de aplicarla y admite hasta ocho letras, números o espacios. Guarda el texto anterior en la copia de la operación.
-- Se pueden editar los colores, el acabado perlado, la decoración y las torretas instaladas.
-- Se corrigió la asignación del vehículo personal a la plaza 01 y la validación de la lectura del remolque al iniciar una conexión.
+- Added a neon purple macOS edition with a compatibility launcher. The Windows edition retains the original green palette.
+- Updated the header with vector lettering and redesigned the tabs, buttons, and selection controls.
+- Added five animated Wanted Stars that respond to clicks, keyboard input, and scrolling. They fade one at a time after a pause.
+- Added scrolling for displays where the full window does not fit.
 
-### Vehículos y garajes
+### Mobile Operations Center
 
-- **Import JSON** junto a **Edit car** permite sustituir únicamente el coche seleccionado y elegir un vehículo de un archivo con varias entradas.
-- Se revisaron el guardado de colores RGB y la comprobación de los cambios en vehículos guardados.
-- Se ampliaron el catálogo, las imágenes y las opciones de modificación. Se añadieron nombres de claxon de Halloween y otras variantes.
-- El registro identifica vehículos guardados que no se han podido asociar a un garaje.
+- Separated the personal garage, anti-aircraft trailer, MOC cab, and MOC trailer into four bunker bays.
+- Added a **Plate style** selector to **Edit trailer**, including the default option.
+- Removed the shared plate text field after a reported crash. The game automatically copies the cab’s plate text to the trailer when they are attached.
+- Added controls for paint colors, pearlescent finish, wheel color, livery, and installed turrets.
+- Fixed personal vehicle assignment to bay 01 and updated how the editor validates trailer data on the first read after connecting.
 
-### Nombres y estadísticas
+### Vehicles and garages
 
-- **Names** incorpora vehículos de Arena War y campos de hasta 62 bytes.
-- **Debug** permite comparar capturas de estadísticas e incluye los ajustes del remolque.
-- Se actualizó la lista de estadísticas de **Main → Unlock All**.
+- Added **Import JSON** next to **Edit car**. It replaces only the selected vehicle and lets you choose one entry from a file containing multiple vehicles.
+- Updated RGB color saving and the checks that verify changes to stored vehicles.
+- Expanded the vehicle catalog, image collection, and modification options. Added names for Halloween horns and other horn variants.
+- Updated the log to identify stored vehicles that the editor could not match to a garage.
 
-### Limitaciones conocidas
+### Names and stats
 
-- El búnker vuelve a copiar el texto de la matrícula de la cabina al enganchar el remolque. Solo el diseño se configura de forma independiente.
-- La compatibilidad de los vehículos y sus modificaciones depende de la versión del juego. La persistencia de los cambios en PS4 queda pendiente de verificación.
+- Added Arena War vehicles and support for fields of up to 62 bytes in **Names**.
+- Added stat snapshot comparisons in **Debug** and included MOC trailer settings.
+- Updated the list of stats used by **Main → Unlock All**.
+
+### Known limitations
+
+- The trailer’s plate style can be set independently. Its text follows the cab’s plate.
+- Vehicle and modification support depends on the game version. Save persistence on PS4 still needs verification.
+- The macOS launcher requires a separate compatibility environment. The app is unsigned and has not been notarized. Visual checks on Windows and macOS are pending.
