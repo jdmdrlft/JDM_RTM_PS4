@@ -51,7 +51,7 @@ Firmware **14.04 and 14.05**: `ps4debug.bin` v1.3.5 adds support for them (v1.3.
 2. On the console, open https://webkitty.arabpixel.net/ and jailbreak it.
 3. In GoldHEN, open **Server Settings** and enable **FTP** and **Payload Loader**.
 4. Start GTA V.
-5. Download `JDM-RTM-GTAV-PS4.zip` from the [Releases](../../releases) page and unzip it. Open `JDM - RTM.exe`, type the IP address of your PS4, then press **1. CONNECT PS4** and **2. CONNECT GTAV**.
+5. Download `JDM-RTM-2.1.0-Windows.zip` from the [Releases](../../releases) page and unzip it. Open `JDM - RTM.exe`, type the IP address of your PS4, then press **1. CONNECT PS4** and **2. CONNECT GTAV**.
 6. Go online, then use the tool. If the outfit list is empty, press **Refresh**.
 7. For names, choose **Character 1 or 2** in the toolbar, then open the **Names** tab. Pick a name in the list, type the new name (the buttons insert colours, styles, sizes and symbols) and press **WRITE & SAVE**. Wait for the bar to finish and for the message "is set and saved" before changing session.
 8. For vehicles, open the **Vehicle** tab with a car of yours out (you can be on foot next to it), choose what you want in the categories and press **Apply changes**. The whole guide is in [HOW_TO_USE.md](HOW_TO_USE.md).
