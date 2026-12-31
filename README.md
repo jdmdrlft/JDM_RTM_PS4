@@ -1,7 +1,7 @@
 # JDM - RTM
 
 Desktop tool for GTA V 1.57 on PS4, for Windows and Mac.
-Version 2.1.0, made by **jdm_drlft**.
+Version 2.3.4, made by **jdm_drlft**.
 
 There is a separate program for the native PS5 edition: JDM - RTM PS5. This one only works with the PS4 edition.
 
@@ -40,12 +40,12 @@ do not extract it over version 2.0.0: some files have moved. To keep your backup
 
 | Tab | What it does |
 | --- | --- |
-| Main | The 20 outfits (name, components, import and export), weapons and ammo, teleport, Fast run, Max stats, K/D, LS Car Meet, Arena War, CEO cash, Pegasus, Unlock all and properties |
+| Main | The 20 outfits (name, components, import and export, show the ones the game hides), weapons and ammo, teleport, Fast run, Max stats, Max health, K/D, LS Car Meet, Arena War, CEO cash, Pegasus, Unlock all and properties |
 | Names | Names of the organization, office, MC, clubhouse, yacht, nightclub, acid lab, pets and Arena War vehicles, with a preview |
 | Vehicle | Colours, parts, wheels, tire design, liveries with pictures, neons, plate and saving to the garage |
-| Garage Editor | The same for saved cars, garage import and export, the MOC trailer, and modded interiors for the Terrorbyte, Avenger and MOC |
-| Tattoo Editor | Every tattoo, named in the language of your computer and in English |
-| Heist Editor | Cayo Perico, Diamond Casino, Doomsday, apartment heists, Kortz Center, other jobs and supplies |
+| Garage Editor | The same for saved cars, blank or custom plates on all of them at once (BLANK ALL, NAME PRESET), Save all cars, Restore cars, garage import and export, the MOC trailer, and modded interiors for the Terrorbyte, Avenger and MOC |
+| Tattoo Editor | Every tattoo, named in the language of your computer and in English, with presets in JSON files |
+| Heist Editor | Cayo Perico, Diamond Casino, Doomsday, apartment heists, Kortz Center, other jobs, supplies and cooldowns |
 | Stats Editor | Stats by group and more than 1,600 packed stats |
 | Money-Rank | Money, rank and RP |
 | Debug | Checks, captures to compare and your own lists of stats |
@@ -64,7 +64,7 @@ On Windows they are kept in the folder of the program. On Mac, in `~/Library/App
 
 ## Status
 
-Everything new in 2.1.0 has been tested with a simulated PS4, not on a real console yet. The numbers of the packed stats
+Everything new in 2.1.0, 2.2.0 and 2.3 has been tested with a simulated PS4, not on a real console yet. The numbers of the packed stats
 come from a list for PC, so try a few first. Keep your copy of 2.0.0 until you have checked this version.
 
 ## Safety and risks
