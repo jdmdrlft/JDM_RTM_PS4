@@ -1,7 +1,7 @@
 # JDM - RTM
 
 Desktop tool for GTA V 1.57 on PS4, for Windows and Mac.
-Version 2.3.4, made by **jdm_drlft**.
+Version 2.3.3, made by **jdm_drlft**.
 
 There is a separate program for the native PS5 edition: JDM - RTM PS5. This one only works with the PS4 edition.
 
@@ -14,6 +14,8 @@ There is a separate program for the native PS5 edition: JDM - RTM PS5. This one 
 - The computer and the console on the same network.
 
 ## Installation
+
+Download the tool from the [Releases](../../releases) page. What changes in each version is in [CHANGELOG.md](CHANGELOG.md).
 
 **Windows.** Extract the zip to a new folder of your own and open `JDM - RTM.exe`. Do not run it from inside the zip, and
 do not extract it over version 2.0.0: some files have moved. To keep your backups, copy your `garage_backups` and

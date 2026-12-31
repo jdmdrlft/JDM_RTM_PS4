@@ -2,11 +2,6 @@
 
 The most recent version comes first.
 
-## 2.3.4 - December 31, 2026
-
-### Fixed
-- Fixed a problem with money.
-
 ## 2.3.3 - December 31, 2026
 
 ### Fixed
@@ -62,6 +57,7 @@ The most recent version comes first.
 - Max health, Unlock all and Give all weapons are highlighted.
 - Give all weapons also saves the weapons as yours, so the game gives them back in the next session. It now says how many
   your character really has.
+- Money: the limit goes from 9 qn to 9.2 qn.
 - Export all leaves out the empty outfit slots.
 
 ### Fixed
